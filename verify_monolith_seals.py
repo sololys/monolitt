@@ -98,7 +98,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Perimeter Isolation & Fail-Closed Defensive Boundary",
         epistemic_law="Zero-Trust Ingress: P(Admit | Invalid_Signature) == 0",
         gate_signature="IngressPacket x AuthSeal -> {OPEN, HOLD, KILL}",
-        witness_head="aa27beb",
+        witness_head="823b3f3",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
