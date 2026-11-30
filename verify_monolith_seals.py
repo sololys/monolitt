@@ -134,7 +134,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Grid-Scale Electrochemical Storage & Thermal Envelope Gate",
         epistemic_law="SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max",
         gate_signature="CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}",
-        witness_head="67fbbee",
+        witness_head="6fc5ac6",
         vault_state="PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)",
     ),
     MonolithSeal(
