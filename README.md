@@ -51,7 +51,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6e984ae` | `59cb2f092de689c8` |
-| **II** | [`BRAHMAN.1`](https://github.com/sololys/Brahman.1) | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PUBLIC_GITHUB` (`MIT`) | `760f0e3` | `ccde8aadfd695302` |
+| **II** | [`BRAHMAN.1`](https://github.com/sololys/Brahman.1) | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PUBLIC_GITHUB` (`MIT`) | `ee7984f` | `b697ac7c0ed473b8` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f775089` | `b02a565d152ff514` |
 | **IV** | [`RTDRA`](https://github.com/sololys/RTDRA) | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PUBLIC_GITHUB` (`ALL RIGHTS RESERVED`) | `b01401c` | `73a066d1ea1c4f5c` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c65e4f` | `a783c0bef968603f` |
@@ -62,7 +62,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **X** | [`GSCX-BATTERY-ENERGY-NETWORK`](https://github.com/sololys/gscx-battery-energy-network) | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PUBLIC_GITHUB` (`MIT`) | `6fc5ac6` | `6fddd9dbafefb53b` |
 | **XI** | [`FEMOS-BIOMIMETIC-NITROGENASE`](https://github.com/sololys/femos-biomimetic-nitrogenase) | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PUBLIC_GITHUB` (`MIT`) | `9534b9b` | `c66feb953876d308` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `f7e5944aa4e86040e2d5ef5080d21e12b1700bb0cfac94e734c4471d59be9452`
+* **Monolith Master Merkle Root (`SHA-256`):** `da998dee82b6160109eee7a64a6329c45b883027c4aba5134586c2d35698b2ec`
 
 ---
 
@@ -93,7 +93,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD     │
 │ Gate I/O    : Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}    │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (RTL Simulation & Gate Vectors)    │
-│ Witness Seal: HEAD @ 760f0e3  |  SHA-256[:16]: ccde8aadfd695302            │
+│ Witness Seal: HEAD @ ee7984f  |  SHA-256[:16]: b697ac7c0ed473b8            │
 │ Vault State : PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)                     │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
