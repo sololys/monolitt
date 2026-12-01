@@ -51,7 +51,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6e984ae` | `59cb2f092de689c8` |
-| **II** | [`BRAHMAN.1`](https://github.com/sololys/Brahman.1) | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PUBLIC_GITHUB` (`MIT`) | `7d5c5ce` | `ca7906942ff8d06e` |
+| **II** | [`BRAHMAN.1`](https://github.com/sololys/Brahman.1) | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PUBLIC_GITHUB` (`MIT`) | `0eef147` | `ecd321c6fdf5b97f` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f775089` | `b02a565d152ff514` |
 | **IV** | [`RTDRA`](https://github.com/sololys/RTDRA) | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PUBLIC_GITHUB` (`ALL RIGHTS RESERVED`) | `b01401c` | `73a066d1ea1c4f5c` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c65e4f` | `a783c0bef968603f` |
@@ -62,7 +62,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **X** | [`GSCX-BATTERY-ENERGY-NETWORK`](https://github.com/sololys/gscx-battery-energy-network) | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PUBLIC_GITHUB` (`MIT`) | `6fc5ac6` | `6fddd9dbafefb53b` |
 | **XI** | [`FEMOS-BIOMIMETIC-NITROGENASE`](https://github.com/sololys/femos-biomimetic-nitrogenase) | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PUBLIC_GITHUB` (`MIT`) | `9534b9b` | `c66feb953876d308` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `c2f7593d71b951be78b10f442f813fb2c6c8c4dd708ca32e5c9e119be8101330`
+* **Monolith Master Merkle Root (`SHA-256`):** `d14e04e385ef7f827008c5ebdd7bcd9874ea002f104f9a07685f48e6189e3255`
 
 ---
 
@@ -93,7 +93,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD     │
 │ Gate I/O    : Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}    │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (RTL Simulation & Gate Vectors)    │
-│ Witness Seal: HEAD @ 7d5c5ce  |  SHA-256[:16]: ca7906942ff8d06e            │
+│ Witness Seal: HEAD @ 0eef147  |  SHA-256[:16]: ecd321c6fdf5b97f            │
 │ Vault State : PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)                     │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -249,7 +249,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`c2f7593d71b951be...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`d14e04e385ef7f82...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
