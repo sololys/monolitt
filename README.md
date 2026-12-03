@@ -51,7 +51,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `0ceb874` | `771c247215e9c6ba` |
-| **II** | `BRAHMAN.1` | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `1be99f5` | `27ba5085d25c5c36` |
+| **II** | `BRAHMAN.1` | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `28b63d6` | `d24c3e061eb73c63` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f06f55d` | `23919c628b12d0e6` |
 | **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b01401c` | `e48ed260171e59cf` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c65e4f` | `a783c0bef968603f` |
@@ -62,7 +62,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6fc5ac6` | `e9caba9876f6a592` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `885a33b` | `10ac671b0e433d52` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `e7dcef0c78429eecf1a0523129692166bd4a68fe917f53c79a1692e83aac3f2b`
+* **Monolith Master Merkle Root (`SHA-256`):** `d0da1b6c35414d11c070c04031eaceeb280571daafb67ab99bcbb9d63d349eab`
 
 ---
 
@@ -93,7 +93,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD     │
 │ Gate I/O    : Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}    │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (RTL Simulation & Gate Vectors)    │
-│ Witness Seal: HEAD @ 1be99f5  |  SHA-256[:16]: 27ba5085d25c5c36            │
+│ Witness Seal: HEAD @ 28b63d6  |  SHA-256[:16]: d24c3e061eb73c63            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
