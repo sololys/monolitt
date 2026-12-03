@@ -50,19 +50,19 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `4202a89` | `f497b6d4928c38d7` |
+| **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `0ceb874` | `771c247215e9c6ba` |
 | **II** | `BRAHMAN.1` | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `1be99f5` | `27ba5085d25c5c36` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f06f55d` | `23919c628b12d0e6` |
 | **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b01401c` | `e48ed260171e59cf` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c65e4f` | `a783c0bef968603f` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `FASE_SPEIL_v0_1` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ee0e489` | `ee5b060ac3cb9266` |
-| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `3645d41` | `06288587a13e7bce` |
+| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `22dac5b` | `a3515836477fe99a` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `9bfb27a` | `b4ebfccbedfc8614` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6fc5ac6` | `e9caba9876f6a592` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `885a33b` | `10ac671b0e433d52` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `43e47f6fcc8a4db5d9053f671bc13a89f1a7f5a583748f10c52eb156ea64ad01`
+* **Monolith Master Merkle Root (`SHA-256`):** `e7dcef0c78429eecf1a0523129692166bd4a68fe917f53c79a1692e83aac3f2b`
 
 ---
 
@@ -78,7 +78,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Phi(State) -> Pi_K(Admissibility) -> Omega(Consequence)      │
 │ Gate I/O    : StateVector[N] x WitnessID -> {OPEN, HOLD, KILL}             │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (INSPIRED_BY != IMPLEMENTS)        │
-│ Witness Seal: HEAD @ 4202a89  |  SHA-256[:16]: f497b6d4928c38d7            │
+│ Witness Seal: HEAD @ 0ceb874  |  SHA-256[:16]: 771c247215e9c6ba            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -191,7 +191,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD     │
 │ Gate I/O    : MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}                 │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Software Append-Only Hash Ledger) │
-│ Witness Seal: HEAD @ 3645d41  |  SHA-256[:16]: 06288587a13e7bce            │
+│ Witness Seal: HEAD @ 22dac5b  |  SHA-256[:16]: a3515836477fe99a            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
