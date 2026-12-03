@@ -53,7 +53,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Locus Zero Monorepo & Consequence-Gated Research Kernel",
         epistemic_law="Phi(State) -> Pi_K(Admissibility) -> Omega(Consequence)",
         gate_signature="StateVector[N] x WitnessID -> {OPEN, HOLD, KILL}",
-        witness_head="8e7e8a2",
+        witness_head="b6f3184",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -134,7 +134,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Grid-Scale Electrochemical Storage & Thermal Envelope Gate",
         epistemic_law="SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max",
         gate_signature="CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}",
-        witness_head="6fc5ac6",
+        witness_head="c43f8f0",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -143,7 +143,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate",
         epistemic_law="Stoichiometric Mass/Charge Balance: sum(Delta_q) == 0",
         gate_signature="RedoxState x BarrierPotential -> {OPEN, HOLD, KILL}",
-        witness_head="885a33b",
+        witness_head="49f16ba",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )

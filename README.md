@@ -50,7 +50,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `8e7e8a2` | `f204315467d5c756` |
+| **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b6f3184` | `cf14d25b3da4400d` |
 | **II** | `BRAHMAN.1` | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `28b63d6` | `d24c3e061eb73c63` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f06f55d` | `23919c628b12d0e6` |
 | **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b01401c` | `e48ed260171e59cf` |
@@ -59,10 +59,10 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **VII** | `FASE_SPEIL_v0_1` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `e125af2` | `6a037d6d06e428b6` |
 | **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b9f1010` | `0d1c3d8c990cd0c9` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `9bfb27a` | `b4ebfccbedfc8614` |
-| **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6fc5ac6` | `e9caba9876f6a592` |
-| **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `885a33b` | `10ac671b0e433d52` |
+| **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `c43f8f0` | `85d8d3dfe3712703` |
+| **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `49f16ba` | `1d4ea37159be81c3` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `08ba1aaf3193cc445e50ac73045523885ce7a93cf1a5a3fb2ba41bc69bedf49c`
+* **Monolith Master Merkle Root (`SHA-256`):** `b20b00d43db26f8fc0eddbc03ffeedc0b7057c377f22ae5a56570f12395c8d28`
 
 ---
 
@@ -78,7 +78,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Phi(State) -> Pi_K(Admissibility) -> Omega(Consequence)      │
 │ Gate I/O    : StateVector[N] x WitnessID -> {OPEN, HOLD, KILL}             │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (INSPIRED_BY != IMPLEMENTS)        │
-│ Witness Seal: HEAD @ 8e7e8a2  |  SHA-256[:16]: f204315467d5c756            │
+│ Witness Seal: HEAD @ b6f3184  |  SHA-256[:16]: cf14d25b3da4400d            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -223,7 +223,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max               │
 │ Gate I/O    : CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}         │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Electro-Thermal Barrier Model)    │
-│ Witness Seal: HEAD @ 6fc5ac6  |  SHA-256[:16]: e9caba9876f6a592            │
+│ Witness Seal: HEAD @ c43f8f0  |  SHA-256[:16]: 85d8d3dfe3712703            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -240,7 +240,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Stoichiometric Mass/Charge Balance: sum(Delta_q) == 0        │
 │ Gate I/O    : RedoxState x BarrierPotential -> {OPEN, HOLD, KILL}          │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Reaction Pathway Gate Simulator)  │
-│ Witness Seal: HEAD @ 885a33b  |  SHA-256[:16]: 10ac671b0e433d52            │
+│ Witness Seal: HEAD @ 49f16ba  |  SHA-256[:16]: 1d4ea37159be81c3            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -249,7 +249,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`08ba1aaf3193cc44...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`b20b00d43db26f8f...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
