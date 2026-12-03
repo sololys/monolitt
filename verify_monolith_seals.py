@@ -63,7 +63,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         epistemic_law="S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD",
         gate_signature="Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}",
         witness_head="2bc942d",
-        vault_state="PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
         monolith_id="MONOLITH III",
@@ -81,7 +81,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         epistemic_law="Lyapunov Barrier V_dot <= -alpha*V & Latency <= tau_crit",
         gate_signature="TelemetryFrame x SafetyEnvelope -> {OPEN, HOLD, KILL}",
         witness_head="b01401c",
-        vault_state="PUBLIC_GITHUB // 0.00 V DC (ALL RIGHTS RESERVED)",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
         monolith_id="MONOLITH V",
@@ -135,7 +135,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         epistemic_law="SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max",
         gate_signature="CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}",
         witness_head="6fc5ac6",
-        vault_state="PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
         monolith_id="MONOLITH XI",
@@ -144,7 +144,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         epistemic_law="Stoichiometric Mass/Charge Balance: sum(Delta_q) == 0",
         gate_signature="RedoxState x BarrierPotential -> {OPEN, HOLD, KILL}",
         witness_head="9534b9b",
-        vault_state="PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )
 

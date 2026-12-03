@@ -6,7 +6,7 @@
 
 > **Coordinate (`5 · Seal`):** [`(0,0) sololys`](https://github.com/sololys) — [`1 · Word`](https://github.com/sololys/skrivevaerelset) → [`2 · Draft`](https://github.com/sololys/epistemic-architectures-notes) → [`3 · Rule`](https://github.com/sololys/epistemic-architectures) → [`4 · Gate`](https://github.com/sololys/ky-rox-public-demonstrators) → **`[5 · Seal]`**
 
-**Monolitt** (*The Monolith*) is the public project map and SHA-256 provenance boundary for **11 sovereign monolith repositories** (7 private Ring II vaults and 4 public domain/kernel repositories) in the `sololys` constellation.
+**Monolitt** (*The Monolith*) is the public project map and SHA-256 provenance boundary for **11 private Ring II monolith vaults** in the `sololys` constellation.
 
 Where the first four public rooms hold essays ([`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)), working derivations ([`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)), formal rules ([`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)), and runnable gate demonstrators ([`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)), **Monolitt** publishes verifiable SHA-256 descriptor seals and explicit public/private vault states across the full monolith index without exposing private Ring II source trees.
 
@@ -51,18 +51,18 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **I** | `GEMINI-CORE` | Locus Zero Monorepo & Consequence-Gated Research Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6e984ae` | `59cb2f092de689c8` |
-| **II** | [`BRAHMAN.1`](https://github.com/sololys/Brahman.1) | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PUBLIC_GITHUB` (`MIT`) | `2bc942d` | `3e7b67cdb44084c1` |
+| **II** | `BRAHMAN.1` | $\mathrm{GF}(2^8)$ Algebraic Syndrome & Hardware Consequence Core | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `2bc942d` | `0241d16362634f0a` |
 | **III** | `KREATIVSYSTEMS.1` | Industrial Orchestration & Deterministic Release Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f775089` | `b02a565d152ff514` |
-| **IV** | [`RTDRA`](https://github.com/sololys/RTDRA) | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PUBLIC_GITHUB` (`ALL RIGHTS RESERVED`) | `b01401c` | `73a066d1ea1c4f5c` |
+| **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b01401c` | `e48ed260171e59cf` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c65e4f` | `a783c0bef968603f` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `FASE_SPEIL_v0_1` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ee0e489` | `ee5b060ac3cb9266` |
 | **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `3645d41` | `06288587a13e7bce` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `392e23d` | `ad7144b68c517f27` |
-| **X** | [`GSCX-BATTERY-ENERGY-NETWORK`](https://github.com/sololys/gscx-battery-energy-network) | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PUBLIC_GITHUB` (`MIT`) | `6fc5ac6` | `6fddd9dbafefb53b` |
-| **XI** | [`FEMOS-BIOMIMETIC-NITROGENASE`](https://github.com/sololys/femos-biomimetic-nitrogenase) | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PUBLIC_GITHUB` (`MIT`) | `9534b9b` | `c66feb953876d308` |
+| **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6fc5ac6` | `e9caba9876f6a592` |
+| **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `9534b9b` | `9061e83698a3a4c3` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `68288558fe96d1b89394440c38d5cc4a4570cf0245f5e5ac2128032ac80b81dc`
+* **Monolith Master Merkle Root (`SHA-256`):** `27622f4ad0c22299f003a19ee6acfa2668da2fabe0e2a7e70b9ff6f49a5208f2`
 
 ---
 
@@ -87,14 +87,14 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH II // BRAHMAN.1                                     [PUBLIC REPO] │
+│ MONOLITH II // BRAHMAN.1                                   [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : GF(2^8) Algebraic Syndrome & Hardware Consequence Core       │
 │ Invariant   : S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD     │
 │ Gate I/O    : Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}    │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (RTL Simulation & Gate Vectors)    │
-│ Witness Seal: HEAD @ 2bc942d  |  SHA-256[:16]: 3e7b67cdb44084c1            │
-│ Vault State : PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)                     │
+│ Witness Seal: HEAD @ 2bc942d  |  SHA-256[:16]: 0241d16362634f0a            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -119,14 +119,14 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH IV // RTDRA                                         [PUBLIC REPO] │
+│ MONOLITH IV // RTDRA                                       [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : Real-Time Deterministic Routing & Cyber-Physical Authority   │
 │ Invariant   : Lyapunov Barrier V_dot <= -alpha*V & Latency <= tau_crit     │
 │ Gate I/O    : TelemetryFrame x SafetyEnvelope -> {OPEN, HOLD, KILL}        │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Zero-Jitter Consequence Routing)  │
-│ Witness Seal: HEAD @ b01401c  |  SHA-256[:16]: 73a066d1ea1c4f5c            │
-│ Vault State : PUBLIC_GITHUB // 0.00 V DC (ALL RIGHTS RESERVED)             │
+│ Witness Seal: HEAD @ b01401c  |  SHA-256[:16]: e48ed260171e59cf            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -217,14 +217,14 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH X // GSCX-BATTERY-ENERGY-NETWORK                    [PUBLIC REPO] │
+│ MONOLITH X // GSCX-BATTERY-ENERGY-NETWORK                  [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : Grid-Scale Electrochemical Storage & Thermal Envelope Gate   │
 │ Invariant   : SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max               │
 │ Gate I/O    : CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}         │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Electro-Thermal Barrier Model)    │
-│ Witness Seal: HEAD @ 6fc5ac6  |  SHA-256[:16]: 6fddd9dbafefb53b            │
-│ Vault State : PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)                     │
+│ Witness Seal: HEAD @ 6fc5ac6  |  SHA-256[:16]: e9caba9876f6a592            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -234,14 +234,14 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH XI // FEMOS-BIOMIMETIC-NITROGENASE                  [PUBLIC REPO] │
+│ MONOLITH XI // FEMOS-BIOMIMETIC-NITROGENASE                [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate│
 │ Invariant   : Stoichiometric Mass/Charge Balance: sum(Delta_q) == 0        │
 │ Gate I/O    : RedoxState x BarrierPotential -> {OPEN, HOLD, KILL}          │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Reaction Pathway Gate Simulator)  │
-│ Witness Seal: HEAD @ 9534b9b  |  SHA-256[:16]: c66feb953876d308            │
-│ Vault State : PUBLIC_GITHUB // 0.00 V DC (MIT LICENSE)                     │
+│ Witness Seal: HEAD @ 9534b9b  |  SHA-256[:16]: 9061e83698a3a4c3            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -249,7 +249,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`68288558fe96d1b8...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`27622f4ad0c22299...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify

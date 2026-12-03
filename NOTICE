@@ -13,18 +13,15 @@ under exclusive copyright (`ALL RIGHTS RESERVED`; see `LICENSE`). No open-source
 license is granted over this index or over any private Ring II vault referenced
 herein.
 
-2. Distinction Between Private Ring II Vaults and Public Sibling Repositories
------------------------------------------------------------------------------
+2. Private Ring II Vaults vs. Public Constellation Rooms
+--------------------------------------------------------
 `monolitt` records 7-character `HEAD` commit witnesses and SHA-256 descriptor
-seals across 11 sovereign monolith repositories:
-  - Private Ring II vaults (`GEMINI-CORE`, `KREATIVSYSTEMS.1`,
-    `AIC-COACHING-SOVEREIGN-ENGINE`, `TONDERSHEELD`, `FASE_SPEIL_v0_1`,
-    `INFRANETT`, `ORGELKRAFT`) remain strictly private (`ALL RIGHTS RESERVED`).
-  - Publicly hosted repositories (`BRAHMAN.1`, `RTDRA`,
-    `GSCX-BATTERY-ENERGY-NETWORK`, `FEMOS-BIOMIMETIC-NITROGENASE`) carry their
-    own repository-level license terms (`ALL RIGHTS RESERVED` in `RTDRA`;
-    separate software-only licenses in `BRAHMAN.1`,
-    `GSCX-BATTERY-ENERGY-NETWORK`, and `FEMOS-BIOMIMETIC-NITROGENASE`).
+seals across all 11 private Ring II vaults (`GEMINI-CORE`, `BRAHMAN.1`,
+`KREATIVSYSTEMS.1`, `RTDRA`, `AIC-COACHING-SOVEREIGN-ENGINE`, `TONDERSHEELD`,
+`FASE_SPEIL_v0_1`, `INFRANETT`, `ORGELKRAFT`, `GSCX-BATTERY-ENERGY-NETWORK`,
+`FEMOS-BIOMIMETIC-NITROGENASE`), all held strictly private (`ALL RIGHTS RESERVED`).
+Publicly hosted `@sololys` rooms carry their own explicit root `LICENSE` and
+`NOTICE` boundaries.
 
 3. Epistemic and Patent Demarcation (0.00 V DC)
 -----------------------------------------------
