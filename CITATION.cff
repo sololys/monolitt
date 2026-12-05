@@ -1,17 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this software, formal specification, or verification harness, please cite it using the metadata below."
+message: "Conceptual display window and cryptographic provenance index (ALL RIGHTS RESERVED). No open-source, patent, or implementation license is granted; cite for academic reference only."
 authors:
   - family-names: "Torjusen"
     given-names: "Marius Egerhei"
     orcid: "https://orcid.org/0009-0006-0431-6637"
     affiliation: "Granitum Physics // Sovereign Consequence Architecture, Norway"
-title: "Monolitt: Cryptographic Provenance Index, Merkle Audit Harness & Domain Gate Specifications Across 11 Cyber-Physical Architectures (sololys/monolitt v1.5.1)"
-version: "1.5.1"
+title: "Monolitt: Cryptographic Provenance Index & Conceptual Display Window Across 11 Ring II Architectures (sololys/monolitt)"
+version: "1.5.2"
 doi: "10.5281/zenodo.24032518"
 date-released: "2026-11-07"
 url: "https://github.com/sololys/monolitt"
 repository-code: "https://github.com/sololys/monolitt"
-license: "MIT"
+license: "LicenseRef-AllRightsReserved"
 keywords:
   - "cryptographic-provenance"
   - "merkle-tree"

@@ -1,7 +1,8 @@
 {
-  "title": "Monolitt: Cryptographic Provenance Index, Merkle Audit Harness & Domain Gate Specifications Across 11 Cyber-Physical Architectures (sololys/monolitt v1.5.1)",
-  "version": "1.5.1",
-  "upload_type": "software",
+  "title": "Monolitt: Cryptographic Provenance Index & Conceptual Display Window Across 11 Ring II Architectures (sololys/monolitt)",
+  "version": "1.5.2",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
   "publication_date": "2026-11-07",
   "creators": [
     {
@@ -10,8 +11,8 @@
       "affiliation": "Granitum Physics // Sovereign Consequence Architecture, Norway"
     }
   ],
-  "access_right": "open",
-  "license": "MIT",
+  "access_right": "closed",
+  "notes": "ALL RIGHTS RESERVED. Conceptual display window and cryptographic provenance index only; no open-source, patent, FASE-SPEIL key, or hardware implementation license is granted.",
   "keywords": [
     "cryptographic-provenance",
     "merkle-tree",

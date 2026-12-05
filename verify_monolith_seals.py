@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage",
         epistemic_law="Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD",
         gate_signature="MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}",
-        witness_head="309a245",
+        witness_head="8626670",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -164,9 +164,13 @@ class TestMonolithIndex(unittest.TestCase):
         cls.readme_path = cls.repo_root / "README.md"
         cls.license_path = cls.repo_root / "LICENSE"
         cls.notice_path = cls.repo_root / "NOTICE"
+        cls.cff_path = cls.repo_root / "CITATION.cff"
+        cls.zenodo_path = cls.repo_root / ".zenodo.json"
         cls.readme_text = cls.readme_path.read_text(encoding="utf-8")
         cls.license_text = cls.license_path.read_text(encoding="utf-8")
         cls.notice_text = cls.notice_path.read_text(encoding="utf-8")
+        cls.cff_text = cls.cff_path.read_text(encoding="utf-8")
+        cls.zenodo_text = cls.zenodo_path.read_text(encoding="utf-8")
 
     def test_00_zero_ip_leakage_and_merkle_root(self) -> None:
         self.assertEqual(len(RING_II_MONOLITHS), 11)
@@ -176,8 +180,14 @@ class TestMonolithIndex(unittest.TestCase):
         self.assertIn("ALL RIGHTS RESERVED", self.readme_text)
         self.assertIn("ALL RIGHTS RESERVED", self.license_text)
         self.assertIn("All Rights Reserved", self.notice_text)
+        self.assertIn("LicenseRef-AllRightsReserved", self.cff_text)
+        self.assertIn("ALL RIGHTS RESERVED", self.zenodo_text)
+        self.assertIn('"access_right": "closed"', self.zenodo_text)
         self.assertNotIn("MIT License", self.license_text)
         self.assertNotIn("MIT License", self.notice_text)
+        for open_lic in ('"MIT"', "'MIT'", "license: MIT", "Apache", "GPL", "CC-BY"):
+            self.assertNotIn(open_lic, self.cff_text)
+            self.assertNotIn(open_lic, self.zenodo_text)
         self.assertIn("INSPIRED_BY != IMPLEMENTS != PROVES", self.readme_text)
         forbidden_tokens = (
             "Permission is hereby granted, free of charge",
@@ -189,6 +199,8 @@ class TestMonolithIndex(unittest.TestCase):
             self.assertNotIn(token, self.readme_text)
             self.assertNotIn(token, self.license_text)
             self.assertNotIn(token, self.notice_text)
+            self.assertNotIn(token, self.cff_text)
+            self.assertNotIn(token, self.zenodo_text)
 
     def _verify_monolith_card(self, index: int) -> None:
         m = RING_II_MONOLITHS[index]
