@@ -89,7 +89,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Sovereign Decision-Support & Epistemic Drift Auditing",
         epistemic_law="Claim_Tier(C) <= Evidence_Tier(E); Unverified => HOLD",
         gate_signature="AssertionGraph x EvidenceChain -> {OPEN, HOLD, KILL}",
-        witness_head="1d6dcae",
+        witness_head="c4be74c",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
