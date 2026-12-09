@@ -80,7 +80,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Real-Time Deterministic Routing & Cyber-Physical Fleet Authority",
         epistemic_law="Lyapunov Barrier V_dot <= -alpha*V & Latency <= tau_crit",
         gate_signature="TelemetryFrame x SafetyEnvelope -> {OPEN, HOLD, KILL}",
-        witness_head="b01401c",
+        witness_head="487d307",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
