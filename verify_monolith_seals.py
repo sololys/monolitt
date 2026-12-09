@@ -62,7 +62,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="GF(2^8) Algebraic Syndrome & Hardware Consequence Core",
         epistemic_law="S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD",
         gate_signature="Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}",
-        witness_head="28fd5b5",
+        witness_head="b54285e",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -89,7 +89,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Sovereign Decision-Support & Epistemic Drift Auditing",
         epistemic_law="Claim_Tier(C) <= Evidence_Tier(E); Unverified => HOLD",
         gate_signature="AssertionGraph x EvidenceChain -> {OPEN, HOLD, KILL}",
-        witness_head="0f3d2f4",
+        witness_head="8e9263c",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
