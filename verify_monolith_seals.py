@@ -2,7 +2,7 @@
 """
 MONOLITT // Zero-Knowledge & Cryptographic Seal Verifier (0xABCDEF00)
 =====================================================================
-Deterministic verification suite for the 11 Sovereign Monoliths.
+Deterministic verification suite for the 16 Sovereign Monoliths.
 
 Boundary Contract:
   - Evidence Tier: L1 (Locally demonstrated deterministic software only).
@@ -146,6 +146,51 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         witness_head="44af046",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
+    MonolithSeal(
+        monolith_id="MONOLITH XII",
+        codename="ROSETTA-OMNI-CODEX",
+        domain_class="OMNI v0.1 Formal Realization Grammar & 3-Way Silicon Sluice",
+        epistemic_law="Subsumption Order: KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)",
+        gate_signature="GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="44a8cab",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
+    ),
+    MonolithSeal(
+        monolith_id="MONOLITH XIII",
+        codename="CARBON-BENCH",
+        domain_class="48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
+        epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
+        gate_signature="FractureVector[48] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="3db4dd5",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
+    ),
+    MonolithSeal(
+        monolith_id="MONOLITH XIV",
+        codename="OMEGA-GATE-QNX",
+        domain_class="QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers",
+        epistemic_law="Monotonic Deadline tau <= tau_max & Trip-Free L01 Reset",
+        gate_signature="Capsule205B x MonotonicNs -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="27b2489",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
+    ),
+    MonolithSeal(
+        monolith_id="MONOLITH XV",
+        codename="KOSMOS",
+        domain_class="Symplectic 3D (q, p) Surface-Plate Interlock & KTRN WAL Kernel",
+        epistemic_law="Durable-First fsync(WAL) < Latch & 1024-Channel Shear-Pin TRAP",
+        gate_signature="PhasePoint3D(q, p) x WalAnchor -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="50784a9",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
+    ),
+    MonolithSeal(
+        monolith_id="MONOLITH XVI",
+        codename="REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY",
+        domain_class="Multi-Door Realization Grammar Corpus & Admissibility Vault",
+        epistemic_law="One-Way Realization: u != 0 => (x in K & W_ext != empty)",
+        gate_signature="PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="46808ea",
+        vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
+    ),
 )
 
 
@@ -173,7 +218,7 @@ class TestMonolithIndex(unittest.TestCase):
         cls.zenodo_text = cls.zenodo_path.read_text(encoding="utf-8")
 
     def test_00_zero_ip_leakage_and_merkle_root(self) -> None:
-        self.assertEqual(len(RING_II_MONOLITHS), 11)
+        self.assertEqual(len(RING_II_MONOLITHS), 16)
         merkle = compute_monolith_merkle_root()
         self.assertEqual(len(merkle), 64)
         self.assertIn(merkle, self.readme_text)
@@ -245,11 +290,26 @@ class TestMonolithIndex(unittest.TestCase):
     def test_11_monolith_xi_femos_nitrogenase(self) -> None:
         self._verify_monolith_card(10)
 
+    def test_12_monolith_xii_rosetta_omni_codex(self) -> None:
+        self._verify_monolith_card(11)
+
+    def test_13_monolith_xiii_carbon_bench(self) -> None:
+        self._verify_monolith_card(12)
+
+    def test_14_monolith_xiv_omega_gate_qnx(self) -> None:
+        self._verify_monolith_card(13)
+
+    def test_15_monolith_xv_kosmos(self) -> None:
+        self._verify_monolith_card(14)
+
+    def test_16_monolith_xvi_realiseringsgrammatikk(self) -> None:
+        self._verify_monolith_card(15)
+
 
 if __name__ == "__main__":
     if "--print-seals" in sys.argv or "--verify" in sys.argv:
         print(
-            f"[MONOLITT // 0xABCDEF00] Auditing 11 Sovereign Monolith Seals "
+            f"[MONOLITT // 0xABCDEF00] Auditing 16 Sovereign Monolith Seals "
             f"(Merkle: {compute_monolith_merkle_root()[:16]}...)"
         )
         for m in RING_II_MONOLITHS:

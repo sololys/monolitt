@@ -16,10 +16,12 @@ herein.
 2. Private Ring II Vaults vs. Public Constellation Rooms
 --------------------------------------------------------
 `monolitt` records 7-character `HEAD` commit witnesses and SHA-256 descriptor
-seals across all 11 private Ring II vaults (`GEMINI-CORE`, `BRAHMAN.1`,
+seals across all 16 private Ring II vaults (`GEMINI-CORE`, `BRAHMAN.1`,
 `KREATIVSYSTEMS.1`, `RTDRA`, `AIC-COACHING-SOVEREIGN-ENGINE`, `TONDERSHEELD`,
 `FASE_SPEIL_v0_1`, `INFRANETT`, `ORGELKRAFT`, `GSCX-BATTERY-ENERGY-NETWORK`,
-`FEMOS-BIOMIMETIC-NITROGENASE`), all held strictly private (`ALL RIGHTS RESERVED`).
+`FEMOS-BIOMIMETIC-NITROGENASE`, `ROSETTA-OMNI-CODEX`, `CARBON-BENCH`,
+`OMEGA-GATE-QNX`, `KOSMOS`, `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY`), all held
+strictly private (`ALL RIGHTS RESERVED`).
 Publicly hosted `@sololys` rooms carry their own explicit root `LICENSE` and
 `NOTICE` boundaries.
 

@@ -6,7 +6,7 @@
 
 > **Coordinate (`5 · Seal`):** [`(0,0) sololys`](https://github.com/sololys) — [`1 · Word`](https://github.com/sololys/skrivevaerelset) → [`2 · Draft`](https://github.com/sololys/epistemic-architectures-notes) → [`3 · Rule`](https://github.com/sololys/epistemic-architectures) → [`4 · Gate`](https://github.com/sololys/ky-rox-public-demonstrators) → **`[5 · Seal]`**
 
-**Monolitt** (*The Monolith*) is the public project map and SHA-256 provenance boundary for **11 private Ring II monolith vaults** in the `sololys` constellation.
+**Monolitt** (*The Monolith*) is the public project map and SHA-256 provenance boundary for **16 private Ring II monolith vaults** in the `sololys` constellation.
 
 Where the first four public rooms hold essays ([`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)), working derivations ([`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)), formal rules ([`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)), and runnable gate demonstrators ([`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)), **Monolitt** publishes verifiable SHA-256 descriptor seals and explicit public/private vault states across the full monolith index without exposing private Ring II source trees.
 
@@ -36,7 +36,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 | Layer | Publicly Indexed in `monolitt` (Green Light) | Sealed in Private Ring II Vaults (Red Light — `0.00 V`) |
 | :--- | :--- | :--- |
-| **1. Monolith Identity** | Canonical Monolith ID (`MONOLITH I`–`XI`) & Domain Class | Internal module trees, proprietary file paths, customer topologies |
+| **1. Monolith Identity** | Canonical Monolith ID (`MONOLITH I`–`XVI`) & Domain Class | Internal module trees, proprietary file paths, customer topologies |
 | **2. Epistemic Law** | Governing conservation law or barrier invariant ($\Phi \to \Pi_K \to \Omega$) | Calibrated process constants, reactor geometry, catalyst stoichiometry, Riccati weights |
 | **3. Gate Signature** | Abstract state-vector domain $\to$ consequence output $\{\text{OPEN}, \text{HOLD}, \text{KILL}\}$ | Proprietary parsers, hardware drivers, routing kernels, commercial IP |
 | **4. Witness Seal** | 7-char `HEAD` commit witness & 16-char SHA-256 descriptor seal | Commercial roadmaps, financial syntheses, deployment credentials |
@@ -46,7 +46,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ---
 
-## 2. Sovereign Monolith Index (`11/11 Sealed`)
+## 2. Sovereign Monolith Index (`16/16 Sealed`)
 
 | Monolith | Chamber Codename | Primary Domain | Visibility & License | Witness | Descriptor Seal (`SHA-256[:16]`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -61,12 +61,17 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `5a132f3` | `49c16061daa6d8a1` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `51859ea` | `f475df6e17aa30b9` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `44af046` | `393752640bc46680` |
+| **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `44a8cab` | `7cc843914e944a3e` |
+| **XIII** | `CARBON-BENCH` | 48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `3db4dd5` | `c5868cc78bbefbe9` |
+| **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `27b2489` | `c999369c61770533` |
+| **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
+| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `46808ea` | `ce4c4ae2b0a5ddf5` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `398bc93a9dbb512d1eb5329db4f6e83d90f910cd833de4409c920f3fb663a7d2`
+* **Monolith Master Merkle Root (`SHA-256`):** `5f360565abadcb8a2333f6ceb0f7d5ae9c4106191b806d597b62b616aaae6c25`
 
 ---
 
-## 3. The 11 Sealed Monoliths (`MONOLITH I – XI`)
+## 3. The 16 Sealed Monoliths (`MONOLITH I – XVI`)
 
 ### MONOLITH I // `GEMINI-CORE`
 
@@ -245,11 +250,86 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
+
+### MONOLITH XII // `ROSETTA-OMNI-CODEX`
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MONOLITH XII // ROSETTA-OMNI-CODEX                         [RING II VAULT] │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Domain      : OMNI v0.1 Formal Realization Grammar & 3-Way Sluice          │
+│ Invariant   : KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)        │
+│ Gate I/O    : GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}        │
+│ Evidence    : Deterministic Typecheck, C11/SV/Py XOR==0 & Doc78 STA        │
+│ Witness Seal: HEAD @ 44a8cab  |  SHA-256[:16]: 7cc843914e944a3e            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### MONOLITH XIII // `CARBON-BENCH`
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MONOLITH XIII // CARBON-BENCH                              [RING II VAULT] │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Domain      : 48-Cell Fixed-Point Fracture & iCE40UP5K STA Suite           │
+│ Invariant   : Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)      │
+│ Gate I/O    : FractureVector[48] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
+│ Evidence    : C11/C++17/Rust/RTL/AVR Multi-Substrate Fracture Verification │
+│ Witness Seal: HEAD @ 3db4dd5  |  SHA-256[:16]: c5868cc78bbefbe9            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### MONOLITH XIV // `OMEGA-GATE-QNX`
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MONOLITH XIV // OMEGA-GATE-QNX                             [RING II VAULT] │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Domain      : QNX Neutrino 8.0 Fixed-Priority Resource Managers            │
+│ Invariant   : Monotonic Deadline tau <= tau_max & Trip-Free L01 Reset      │
+│ Gate I/O    : Capsule205B x MonotonicNs -> {OPEN, HOLD, TRAP, KILL}        │
+│ Evidence    : QNX 8.0 /dev/omega_gate & /dev/alphabet_v04 + RTL Interlock  │
+│ Witness Seal: HEAD @ 27b2489  |  SHA-256[:16]: c999369c61770533            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### MONOLITH XV // `KOSMOS`
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MONOLITH XV // KOSMOS                                      [RING II VAULT] │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Domain      : Symplectic 3D (q, p) Interlock & KTRN WAL Kernel             │
+│ Invariant   : Durable-First fsync(WAL) < Latch & 1024-Ch Shear-Pin TRAP    │
+│ Gate I/O    : PhasePoint3D(q, p) x WalAnchor -> {OPEN, HOLD, TRAP, KILL}   │
+│ Evidence    : 1950s Mechanical-Physics Kernel & 384/384 XOR == 0 Parity    │
+│ Witness Seal: HEAD @ 50784a9  |  SHA-256[:16]: e6476d6541f284d7            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+### MONOLITH XVI // `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY`
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MONOLITH XVI // REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY     [RING II VAULT] │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Domain      : Multi-Door Realization Grammar & Admissibility Vault         │
+│ Invariant   : One-Way Realization: u != 0 => (x in K & W_ext != empty)     │
+│ Gate I/O    : PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}  │
+│ Evidence    : Locked Passage Manifests, Door Contracts & Bridge Gates      │
+│ Witness Seal: HEAD @ 46808ea  |  SHA-256[:16]: ce4c4ae2b0a5ddf5            │
+│ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
+└────────────────────────────────────────────────────────────────────────────┘
+```
 ---
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 11 SHA-256 monolith descriptors, verifies the master Merkle root (`398bc93a9dbb512d...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`5f360565abadcb8a...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
