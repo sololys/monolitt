@@ -161,7 +161,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="50-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
         epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
         gate_signature="FractureVector[50] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="18668fc",
+        witness_head="a29b6bd",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
