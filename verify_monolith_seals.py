@@ -103,11 +103,11 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     ),
     MonolithSeal(
         monolith_id="MONOLITH VII",
-        codename="FASE_SPEIL_v0_1",
+        codename="FASE-SPEIL-ENIGMA",
         domain_class="Phase-Coherent State Reflection & Bidirectional Telemetry",
         epistemic_law="Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD",
         gate_signature="ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}",
-        witness_head="d7f68ab",
+        witness_head="4c2d3e5",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(

@@ -56,7 +56,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `487d307` | `d9a0cf37442d73b1` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `8e9263c` | `bc62146cbd0bf37e` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
-| **VII** | `FASE_SPEIL_v0_1` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `d7f68ab` | `4e2c8692dbf8a6dc` |
+| **VII** | `FASE-SPEIL-ENIGMA` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `4c2d3e5` | `2ce8f7562e3c0dd9` |
 | **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `1781019` | `fb82d2d355e46046` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ab52f7f` | `eec85eab7133eba7` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
@@ -67,7 +67,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `46808ea` | `ce4c4ae2b0a5ddf5` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `ebd3382784586216fa299d0cd1d03d5135797b0bfaefa4a1ede8b4ca9b224a02`
+* **Monolith Master Merkle Root (`SHA-256`):** `10d91fb920fdb3b307ed68d4c0451db215594af5711197e1b67ef4e6fc8cf24d`
 
 ---
 
@@ -167,19 +167,19 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### MONOLITH VII // `FASE_SPEIL_v0_1`
+### MONOLITH VII // `FASE-SPEIL-ENIGMA`
 
-![MONOLITH VII // FASE_SPEIL_v0_1 (-240m Benthic K-POD) Architectural Plate](assets/monolith_vii_fase_speil.jpg)
+![MONOLITH VII // FASE-SPEIL-ENIGMA (-240m Benthic K-POD) Architectural Plate](assets/monolith_vii_fase_speil.jpg)
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH VII // FASE_SPEIL_v0_1                            [RING II VAULT] │
+│ MONOLITH VII // FASE-SPEIL-ENIGMA                          [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : Phase-Coherent State Reflection & Bidirectional Telemetry    │
 │ Invariant   : Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD    │
 │ Gate I/O    : ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}         │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Phase-Locked Mirroring Kernel)    │
-│ Witness Seal: HEAD @ d7f68ab  |  SHA-256[:16]: 4e2c8692dbf8a6dc            │
+│ Witness Seal: HEAD @ 4c2d3e5  |  SHA-256[:16]: 2ce8f7562e3c0dd9            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
