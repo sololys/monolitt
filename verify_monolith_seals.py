@@ -107,7 +107,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Phase-Coherent State Reflection & Bidirectional Telemetry",
         epistemic_law="Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD",
         gate_signature="ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}",
-        witness_head="89a6570",
+        witness_head="d7f68ab",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -158,10 +158,10 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     MonolithSeal(
         monolith_id="MONOLITH XIII",
         codename="CARBON-BENCH",
-        domain_class="48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
+        domain_class="50-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
         epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
-        gate_signature="FractureVector[48] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="3db4dd5",
+        gate_signature="FractureVector[50] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="18668fc",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
