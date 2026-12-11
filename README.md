@@ -59,7 +59,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **VII** | `FASE_SPEIL_v0_1` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `d7f68ab` | `4e2c8692dbf8a6dc` |
 | **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `1781019` | `fb82d2d355e46046` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `79e70f8` | `9ba43e0c0a854379` |
-| **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `51859ea` | `f475df6e17aa30b9` |
+| **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `34f364e` | `a422b23abf59fcf7` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `44a8cab` | `7cc843914e944a3e` |
 | **XIII** | `CARBON-BENCH` | 50-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `a29b6bd` | `0b30a0d34920fee0` |
@@ -67,7 +67,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `46808ea` | `ce4c4ae2b0a5ddf5` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `26a53c66dd30f69b03e021c7bb2f5f50af7bcc508d84db2d78936a2ac9fbbf3c`
+* **Monolith Master Merkle Root (`SHA-256`):** `7a8fbb9bab0cb3b2f9d6d5948ed8188a4ab537c2f49cfde901c721227a9919fa`
 
 ---
 
@@ -226,9 +226,9 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 ├────────────────────────────────────────────────────────────────────────────┤
 │ Domain      : Grid-Scale Electrochemical Storage & Thermal Envelope Gate   │
 │ Invariant   : SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max               │
-│ Gate I/O    : CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}         │
+│ Gate I/O    : CellMatrixState x ThermalLimit -> {OPEN, HOLD, TRAP, KILL}   │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Electro-Thermal Barrier Model)    │
-│ Witness Seal: HEAD @ 51859ea  |  SHA-256[:16]: f475df6e17aa30b9            │
+│ Witness Seal: HEAD @ f9de1db  |  SHA-256[:16]: b840f8f01e6d417a            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```

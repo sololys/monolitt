@@ -133,8 +133,8 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         codename="GSCX-BATTERY-ENERGY-NETWORK",
         domain_class="Grid-Scale Electrochemical Storage & Thermal Envelope Gate",
         epistemic_law="SOC in [SOC_min, SOC_max] & dT/dt <= T_dot_max",
-        gate_signature="CellMatrixState x ThermalLimit -> {OPEN, HOLD, KILL}",
-        witness_head="51859ea",
+        gate_signature="CellMatrixState x ThermalLimit -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="f9de1db",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
