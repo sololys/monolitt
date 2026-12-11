@@ -221,7 +221,9 @@ class TestMonolithIndex(unittest.TestCase):
         self.assertEqual(len(RING_II_MONOLITHS), 16)
         merkle = compute_monolith_merkle_root()
         self.assertEqual(len(merkle), 64)
-        self.assertIn(merkle, self.readme_text)
+        root_prefix = "* **Monolith Master Merkle Root (`SHA-256`):** `"
+        root_lines = [line for line in self.readme_text.splitlines() if line.startswith(root_prefix)]
+        self.assertEqual(root_lines, [f"{root_prefix}{merkle}`"], "README master Merkle root mismatch")
         self.assertIn("ALL RIGHTS RESERVED", self.readme_text)
         self.assertIn("ALL RIGHTS RESERVED", self.license_text)
         self.assertIn("All Rights Reserved", self.notice_text)
@@ -307,9 +309,9 @@ class TestMonolithIndex(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    if "--print-seals" in sys.argv or "--verify" in sys.argv:
+    if sys.argv[1:] == ["--print-seals"]:
         print(
-            f"[MONOLITT // 0xABCDEF00] Auditing 16 Sovereign Monolith Seals "
+            f"[MONOLITT // 0xABCDEF00] Displaying 16 Sovereign Monolith Seals "
             f"(Merkle: {compute_monolith_merkle_root()[:16]}...)"
         )
         for m in RING_II_MONOLITHS:
@@ -319,4 +321,5 @@ if __name__ == "__main__":
             )
         print(f"  MERKLE_ROOT   | {compute_monolith_merkle_root()}")
         sys.exit(0)
-    unittest.main(verbosity=2)
+    test_args = sys.argv[:1] + sys.argv[2:] if sys.argv[1:2] == ["--verify"] else sys.argv
+    unittest.main(argv=test_args, verbosity=2)
