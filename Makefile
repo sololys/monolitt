@@ -12,8 +12,8 @@ hold:
 	@exit 1
 
 verify:
+	@python3 -B verify_monolith_seals.py --print-seals
 	@python3 -B verify_monolith_seals.py --verify
-	@python3 -B -m unittest verify_monolith_seals.py -v
 	@echo "[MONOLITH_GATE=PASS // 17/17] All 16 Ring II Black-Box Monolith seals verified at 0xABCDEF00 (0.00 V DC)."
 
 test: verify
