@@ -62,7 +62,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="GF(2^8) Algebraic Syndrome & Hardware Consequence Core",
         epistemic_law="S(r) = H * r^T in GF(2^8) [p(x) = 0x11D]; S != 0 => HOLD",
         gate_signature="Frame[208B] x CRC32 -> {OPEN (24V), HOLD (0V), KILL (0V)}",
-        witness_head="b54285e",
+        witness_head="58d7f53",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -71,7 +71,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Industrial Orchestration & Deterministic Release Synthesis",
         epistemic_law="Idempotent Build Graph: H(Source_Tree) == H(Manifest_Target)",
         gate_signature="BuildDAG x SHA256_Manifest -> {OPEN, HOLD, KILL}",
-        witness_head="9a56a0d",
+        witness_head="0f04656",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -107,7 +107,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Phase-Coherent State Reflection & Bidirectional Telemetry",
         epistemic_law="Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD",
         gate_signature="ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}",
-        witness_head="4c2d3e5",
+        witness_head="e823d3a",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -158,10 +158,10 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     MonolithSeal(
         monolith_id="MONOLITH XIII",
         codename="CARBON-BENCH",
-        domain_class="50-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
+        domain_class="47-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
         epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
-        gate_signature="FractureVector[50] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="a29b6bd",
+        gate_signature="FractureVector[47] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="10c1a82",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
