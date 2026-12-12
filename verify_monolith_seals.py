@@ -125,7 +125,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis",
         epistemic_law="Energy Boundedness: E_acoustic + E_dissipated <= E_supply",
         gate_signature="HarmonicRegister x PressureState -> {OPEN, HOLD, KILL}",
-        witness_head="293440e",
+        witness_head="bf2fe17",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -143,7 +143,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate",
         epistemic_law="Stoichiometric Mass/Charge Balance: sum(Delta_q) == 0",
         gate_signature="RedoxState x BarrierPotential -> {OPEN, HOLD, KILL}",
-        witness_head="34f364e",
+        witness_head="247b266",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
