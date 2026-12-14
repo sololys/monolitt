@@ -188,7 +188,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Multi-Door Realization Grammar Corpus & Admissibility Vault",
         epistemic_law="One-Way Realization: u != 0 => (x in K & W_ext != empty)",
         gate_signature="PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="cccfcdd",
+        witness_head="99ce759",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )
