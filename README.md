@@ -65,9 +65,9 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XIII** | `CARBON-BENCH` | 47-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `10c1a82` | `c49a47540e2d2fad` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `27b2489` | `c999369c61770533` |
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
-| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `46808ea` | `ce4c4ae2b0a5ddf5` |
+| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cccfcdd` | `ca315783ac60a7f0` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `4c869c242a47d2d1238fdb903898c4dc5d77601a994a104bd0d142ae519d47c3`
+* **Monolith Master Merkle Root (`SHA-256`):** `6e6a961b67d07568b6fa08172af9ec5be371d6b0b6e899e92a8e03b18ba24804`
 
 ---
 
@@ -321,7 +321,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : One-Way Realization: u != 0 => (x in K & W_ext != empty)     │
 │ Gate I/O    : PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}  │
 │ Evidence    : Locked Passage Manifests, Door Contracts & Bridge Gates      │
-│ Witness Seal: HEAD @ 46808ea  |  SHA-256[:16]: ce4c4ae2b0a5ddf5            │
+│ Witness Seal: HEAD @ cccfcdd  |  SHA-256[:16]: ca315783ac60a7f0            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -329,7 +329,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`767aab4751d8436f...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`6e6a961b67d07568...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
