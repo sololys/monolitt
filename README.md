@@ -61,13 +61,13 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7845907` | `3a6b9d4bd256aae6` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
-| **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7b1f33f` | `9ad78c2f1a5cef2c` |
+| **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6062599` | `257e97964e069238` |
 | **XIII** | `CARBON-BENCH` | 48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `fdbd8c6` | `b599faeffdba0824` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `27b2489` | `c999369c61770533` |
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b821886` | `2276a704e9e2b67a` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `8f374c9b48a572d216c199e9aa414dc1a56a64ba685c548d4f11aefcbd08aabd`
+* **Monolith Master Merkle Root (`SHA-256`):** `361ffc38607811a943295ec02d4636952c5048f6c2e552cbf9e1ee3f7d300247`
 
 ---
 
@@ -261,7 +261,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)        │
 │ Gate I/O    : GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}        │
 │ Evidence    : Deterministic Typecheck, C11/SV/Py XOR==0 & Doc78 STA        │
-│ Witness Seal: HEAD @ 7b1f33f  |  SHA-256[:16]: 9ad78c2f1a5cef2c            │
+│ Witness Seal: HEAD @ 6062599  |  SHA-256[:16]: 257e97964e069238            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```

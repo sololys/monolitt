@@ -152,7 +152,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="OMNI v0.1 Formal Realization Grammar & 3-Way Silicon Sluice",
         epistemic_law="Subsumption Order: KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)",
         gate_signature="GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="7b1f33f",
+        witness_head="6062599",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
