@@ -62,12 +62,12 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7b1f33f` | `9ad78c2f1a5cef2c` |
-| **XIII** | `CARBON-BENCH` | 47-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `10c1a82` | `c49a47540e2d2fad` |
+| **XIII** | `CARBON-BENCH` | 48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `fdbd8c6` | `b599faeffdba0824` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `27b2489` | `c999369c61770533` |
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b8309c6` | `1e35f48ce46242e2` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `b263af516825306bc7c7da5f700643069196fd390238fe1a805e02f6f8b62dba`
+* **Monolith Master Merkle Root (`SHA-256`):** `2bfea253c22481c99e82a32ae5ff8f9d37a36ad5182d960f403512bd41d704ac`
 
 ---
 
@@ -272,11 +272,11 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 ┌────────────────────────────────────────────────────────────────────────────┐
 │ MONOLITH XIII // CARBON-BENCH                              [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
-│ Domain      : 47-Cell Fixed-Point Fracture & iCE40UP5K STA Suite           │
+│ Domain      : 48-Cell Fixed-Point Fracture & iCE40UP5K STA Suite           │
 │ Invariant   : Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)      │
-│ Gate I/O    : FractureVector[47] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
+│ Gate I/O    : FractureVector[48] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
 │ Evidence    : C11/C++17/Rust/RTL/AVR Multi-Substrate Fracture Verification │
-│ Witness Seal: HEAD @ 10c1a82  |  SHA-256[:16]: c49a47540e2d2fad            │
+│ Witness Seal: HEAD @ fdbd8c6  |  SHA-256[:16]: b599faeffdba0824            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
