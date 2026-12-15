@@ -61,13 +61,13 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7845907` | `3a6b9d4bd256aae6` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
-| **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6062599` | `257e97964e069238` |
+| **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `c18e2d2` | `ed386c7d1c3b5479` |
 | **XIII** | `CARBON-BENCH` | 48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `fdbd8c6` | `b599faeffdba0824` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `27b2489` | `c999369c61770533` |
-| **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `50784a9` | `e6476d6541f284d7` |
-| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b821886` | `2276a704e9e2b67a` |
+| **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
+| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `d21cbb7` | `64f3c22ce54dc255` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `361ffc38607811a943295ec02d4636952c5048f6c2e552cbf9e1ee3f7d300247`
+* **Monolith Master Merkle Root (`SHA-256`):** `2f3ffd57aba66f83274672742ee0fbcc0054b076c3a881f9662a159734c67428`
 
 ---
 
@@ -261,7 +261,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)        │
 │ Gate I/O    : GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}        │
 │ Evidence    : Deterministic Typecheck, C11/SV/Py XOR==0 & Doc78 STA        │
-│ Witness Seal: HEAD @ 6062599  |  SHA-256[:16]: 257e97964e069238            │
+│ Witness Seal: HEAD @ c18e2d2  |  SHA-256[:16]: ed386c7d1c3b5479            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -306,7 +306,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Durable-First fsync(WAL) < Latch & 1024-Ch Shear-Pin TRAP    │
 │ Gate I/O    : PhasePoint3D(q, p) x WalAnchor -> {OPEN, HOLD, TRAP, KILL}   │
 │ Evidence    : 1950s Mechanical-Physics Kernel & 384/384 XOR == 0 Parity    │
-│ Witness Seal: HEAD @ 50784a9  |  SHA-256[:16]: e6476d6541f284d7            │
+│ Witness Seal: HEAD @ cb4cfa7  |  SHA-256[:16]: 1a3497ba54b75b6a            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -321,7 +321,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : One-Way Realization: u != 0 => (x in K & W_ext != empty)     │
 │ Gate I/O    : PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}  │
 │ Evidence    : Locked Passage Manifests, Door Contracts & Bridge Gates      │
-│ Witness Seal: HEAD @ b821886  |  SHA-256[:16]: 2276a704e9e2b67a            │
+│ Witness Seal: HEAD @ d21cbb7  |  SHA-256[:16]: 64f3c22ce54dc255            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```

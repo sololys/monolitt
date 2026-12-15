@@ -152,7 +152,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="OMNI v0.1 Formal Realization Grammar & 3-Way Silicon Sluice",
         epistemic_law="Subsumption Order: KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)",
         gate_signature="GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="6062599",
+        witness_head="c18e2d2",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -179,7 +179,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Symplectic 3D (q, p) Surface-Plate Interlock & KTRN WAL Kernel",
         epistemic_law="Durable-First fsync(WAL) < Latch & 1024-Channel Shear-Pin TRAP",
         gate_signature="PhasePoint3D(q, p) x WalAnchor -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="50784a9",
+        witness_head="cb4cfa7",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -188,7 +188,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Multi-Door Realization Grammar Corpus & Admissibility Vault",
         epistemic_law="One-Way Realization: u != 0 => (x in K & W_ext != empty)",
         gate_signature="PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="b821886",
+        witness_head="d21cbb7",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )
