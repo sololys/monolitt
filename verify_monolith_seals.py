@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage",
         epistemic_law="Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD",
         gate_signature="MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}",
-        witness_head="fdffaff",
+        witness_head="316cb57",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -188,7 +188,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Multi-Door Realization Grammar Corpus & Admissibility Vault",
         epistemic_law="One-Way Realization: u != 0 => (x in K & W_ext != empty)",
         gate_signature="PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="b8309c6",
+        witness_head="9be2cd4",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )
