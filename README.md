@@ -57,7 +57,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `13e4026` | `4c4023b272f91d27` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `FASE-SPEIL-ENIGMA` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `e0d0527` | `9d17de1fbad4fe02` |
-| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7a49d85` | `7fe7cbf19187e7ea` |
+| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `9845e0f` | `419ce870aec18001` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7845907` | `3a6b9d4bd256aae6` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
@@ -67,7 +67,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `2843dc6` | `ecdc1dae6cc2cb6d` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `f1f9a7e1dd4464b4a711be4ffb6b42c79c9d6fb30c912eec7f3bb870f47267b2`
+* **Monolith Master Merkle Root (`SHA-256`):** `98bfc5840724fb9fcd8eee03d40ddd716cfdbb5b2238aab90ecce155c2181585`
 
 ---
 
@@ -196,7 +196,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD     │
 │ Gate I/O    : MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}                 │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Software Append-Only Hash Ledger) │
-│ Witness Seal: HEAD @ 7a49d85  |  SHA-256[:16]: 7fe7cbf19187e7ea            │
+│ Witness Seal: HEAD @ 9845e0f  |  SHA-256[:16]: 419ce870aec18001            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
