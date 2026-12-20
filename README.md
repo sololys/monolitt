@@ -4,11 +4,13 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0431--6637-A6CE39?style=flat-square)](https://orcid.org/0009-0006-0431-6637)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-ALL__RIGHTS__RESERVED-2d3748?style=flat-square)](LICENSE)
 
-> **Coordinate (`5 · Seal`):** [`(0,0) sololys`](https://github.com/sololys) — [`1 · Word`](https://github.com/sololys/skrivevaerelset) → [`2 · Draft`](https://github.com/sololys/epistemic-architectures-notes) → [`3 · Rule`](https://github.com/sololys/epistemic-architectures) → [`4 · Gate`](https://github.com/sololys/ky-rox-public-demonstrators) → **`[5 · Seal]`**
+> **Coordinate (`5 · Seal`):** [`(0,0) sololys`](https://github.com/sololys) — [`0 · Orientation`](https://github.com/sololys/lila) → [`1 · Word`](https://github.com/sololys/skrivevaerelset) → [`2 · Draft`](https://github.com/sololys/epistemic-architectures-notes) → [`3 · Rule`](https://github.com/sololys/epistemic-architectures) → [`4 · Gate`](https://github.com/sololys/ky-rox-public-demonstrators) → **`[5 · Seal]`**
 
 **Monolitt** (*The Monolith*) is the public project map and SHA-256 provenance boundary for **16 private Ring II monolith vaults** in the `sololys` constellation.
 
-Where the first four public rooms hold essays ([`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)), working derivations ([`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)), formal rules ([`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)), and runnable gate demonstrators ([`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)), **Monolitt** publishes verifiable SHA-256 descriptor seals and explicit public/private vault states across the full monolith index without exposing private Ring II source trees.
+Where the preceding public rooms hold stateless language-model orientation ([`lila`](https://github.com/sololys/lila)), essays ([`skrivevaerelset`](https://github.com/sololys/skrivevaerelset)), working derivations ([`epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes)), formal rules ([`epistemic-architectures`](https://github.com/sololys/epistemic-architectures)), and runnable gate demonstrators ([`ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators)), **Monolitt** publishes verifiable SHA-256 descriptor seals and explicit public/private vault states across the full monolith index without exposing private Ring II source trees.
+
+> **Orientation Reference (Zero Sealing-Authority Transfer):** **[`sololys/lila`](https://github.com/sololys/lila)** ([`ATLAS.md`](https://github.com/sololys/lila/blob/main/ATLAS.md) · [`OPEN.md`](https://github.com/sololys/lila/blob/main/OPEN.md) · [`strip/`](https://github.com/sololys/lila/tree/main/strip); 14-card genesis anchor [`5a61962`](https://github.com/sololys/lila/tree/5a61962888502eb5bc6126ad96e45068cc1c6a50) at `0.00 V DC`) serves side-by-side as the read-only multi-LLM orientation and correspondence strip without holding or receiving any Ring II sealing authority.
 
 ---
 
@@ -329,7 +331,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`e9a5e3af5853e46...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`98bfc5840724fb9f...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
