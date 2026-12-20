@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage",
         epistemic_law="Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD",
         gate_signature="MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}",
-        witness_head="9845e0f",
+        witness_head="664a9d1",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -152,7 +152,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="OMNI v0.1 Formal Realization Grammar & 3-Way Silicon Sluice",
         epistemic_law="Subsumption Order: KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)",
         gate_signature="GlyphTerm x WitnessBudget -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="c18e2d2",
+        witness_head="47f4aa3",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -170,7 +170,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers",
         epistemic_law="Monotonic Deadline tau <= tau_max & Trip-Free L01 Reset",
         gate_signature="Capsule205B x MonotonicNs -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="27b2489",
+        witness_head="02996da",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
