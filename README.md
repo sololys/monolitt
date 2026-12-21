@@ -59,17 +59,17 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `13e4026` | `4c4023b272f91d27` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `FASE-SPEIL-ENIGMA` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ad0c28b` | `d252548c873bcae8` |
-| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `07f205a` | `878bf64422ceeae3` |
+| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6a5e42e` | `da1aadb6cdecede7` |
 | **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `7845907` | `3a6b9d4bd256aae6` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `47f4aa3` | `9e1104c472a01a1b` |
-| **XIII** | `CARBON-BENCH` | 49-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6c7d38d` | `beaa13e4cf3d4afe` |
+| **XIII** | `CARBON-BENCH` | 49-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ca91ab2` | `b83eed416ab64550` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `02996da` | `9218ad23ecf547ec` |
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
-| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `2843dc6` | `ecdc1dae6cc2cb6d` |
+| **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `dabbd45` | `9ec27b1ad3818bdf` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `bae6550affb455e2f8658e4870db4e31d3ced9557b5359b956b257e293673672`
+* **Monolith Master Merkle Root (`SHA-256`):** `d85c33ee8bcb598d9717fdf7f1ab3be50bc1d1b4ad87afa301e29c0586bb7a1c`
 
 ---
 
@@ -198,7 +198,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD     │
 │ Gate I/O    : MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}                 │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Software Append-Only Hash Ledger) │
-│ Witness Seal: HEAD @ 07f205a  |  SHA-256[:16]: 878bf64422ceeae3            │
+│ Witness Seal: HEAD @ 6a5e42e  |  SHA-256[:16]: da1aadb6cdecede7            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -278,7 +278,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)      │
 │ Gate I/O    : FractureVector[49] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
 │ Evidence    : C11/C++17/Rust/RTL/AVR Multi-Substrate Fracture Verification │
-│ Witness Seal: HEAD @ 6c7d38d  |  SHA-256[:16]: beaa13e4cf3d4afe            │
+│ Witness Seal: HEAD @ ca91ab2  |  SHA-256[:16]: b83eed416ab64550            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -323,7 +323,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : One-Way Realization: u != 0 => (x in K & W_ext != empty)     │
 │ Gate I/O    : PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}  │
 │ Evidence    : Locked Passage Manifests, Door Contracts & Bridge Gates      │
-│ Witness Seal: HEAD @ 2843dc6  |  SHA-256[:16]: ecdc1dae6cc2cb6d            │
+│ Witness Seal: HEAD @ dabbd45  |  SHA-256[:16]: 9ec27b1ad3818bdf            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -331,7 +331,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`bae6550affb455e2...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`d85c33ee8bcb598d...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify

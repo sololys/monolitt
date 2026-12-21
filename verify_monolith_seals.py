@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage",
         epistemic_law="Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD",
         gate_signature="MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}",
-        witness_head="07f205a",
+        witness_head="6a5e42e",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -161,7 +161,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="49-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
         epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
         gate_signature="FractureVector[49] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="6c7d38d",
+        witness_head="ca91ab2",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -188,7 +188,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Multi-Door Realization Grammar Corpus & Admissibility Vault",
         epistemic_law="One-Way Realization: u != 0 => (x in K & W_ext != empty)",
         gate_signature="PassageManifest x OrganContract -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="2843dc6",
+        witness_head="dabbd45",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
 )
