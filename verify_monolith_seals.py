@@ -158,10 +158,10 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     MonolithSeal(
         monolith_id="MONOLITH XIII",
         codename="CARBON-BENCH",
-        domain_class="48-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
+        domain_class="49-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite",
         epistemic_law="Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)",
-        gate_signature="FractureVector[48] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
-        witness_head="b16409a",
+        gate_signature="FractureVector[49] x GateNetlist -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="6c7d38d",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
