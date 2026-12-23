@@ -64,12 +64,12 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `47f4aa3` | `9e1104c472a01a1b` |
-| **XIII** | `CARBON-BENCH` | 49-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ca91ab2` | `b83eed416ab64550` |
+| **XIII** | `CARBON-BENCH` | 50-Cell Multi-Substrate Fixed-Point Fracture & Silicon STA Suite | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `6a14ff8` | `9aaeb3abc79ea697` |
 | **XIV** | `OMEGA-GATE-QNX` | QNX Neutrino 8.0 Fixed-Priority Consequence Resource Managers | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `02996da` | `9218ad23ecf547ec` |
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `096cf53` | `6ee503a7e56db164` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `e355dff64ca5637787fcf22b2b8b2499cc3fb46b61a8664df788d95df8739a98`
+* **Monolith Master Merkle Root (`SHA-256`):** `3e1b5e35e8258f97bac969b541362db1a5ddfc6c0b3348472a485a9d79698c27`
 
 ---
 
@@ -274,11 +274,11 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 ┌────────────────────────────────────────────────────────────────────────────┐
 │ MONOLITH XIII // CARBON-BENCH                              [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
-│ Domain      : 49-Cell Fixed-Point Fracture & iCE40UP5K STA Suite           │
+│ Domain      : 50-Cell Fixed-Point Fracture & iCE40UP5K STA Suite           │
 │ Invariant   : Cross-Substrate Parity: C11 ^ Rust ^ RTL == 0 (0 Float)      │
-│ Gate I/O    : FractureVector[49] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
+│ Gate I/O    : FractureVector[50] x GateNetlist -> {OPEN, HOLD, TRAP, KILL} │
 │ Evidence    : C11/C++17/Rust/RTL/AVR Multi-Substrate Fracture Verification │
-│ Witness Seal: HEAD @ ca91ab2  |  SHA-256[:16]: b83eed416ab64550            │
+│ Witness Seal: HEAD @ 6a14ff8  |  SHA-256[:16]: 9aaeb3abc79ea697            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -331,7 +331,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`e355dff64ca56377...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`3e1b5e35e8258f97...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
