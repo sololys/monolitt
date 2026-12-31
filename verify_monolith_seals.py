@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh, 88B FRAM Ring & AR-AA Borsuk SO(3) iCE40",
         epistemic_law="H_k=SHA256(H_{k-1}||F_k), Q(-q)=Q(q) & KILL>TRAP>HOLD>OPEN",
         gate_signature="Capsule x SO(3)_Peres24 x UWB x GaP -> {OPEN,HOLD,TRAP,KILL}",
-        witness_head="460a82a",
+        witness_head="2ef7605",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(

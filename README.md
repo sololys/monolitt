@@ -59,7 +59,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `670aa58` | `37347725fb393ef2` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `TOLLKRAFT` | Two-Way Zero-Float Border Sluice & `2T` Holonomy (ex `FASE-SPEIL-ENIGMA`) | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `39b466f` | `34240022d9e42678` |
-| **VIII** | `INFRANETT` | Air-Gapped Mesh, 88B FRAM Ring & AR-AA Borsuk SO(3) iCE40 | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `460a82a` | `04e4915fd5ab1e02` |
+| **VIII** | `INFRANETT` | Air-Gapped Mesh, 88B FRAM Ring & AR-AA Borsuk SO(3) iCE40 | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `2ef7605` | `bbba163b7a0b360f` |
 | **IX** | `ORGELKRAFT` | Exact-Rational Stoichiometry, Electrochemistry & 0-Float iCE40 Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `55d4a7a` | `7b7750cfee470bfe` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
@@ -69,7 +69,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `096cf53` | `6ee503a7e56db164` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `a4ef30e488e4a27fc3a4ff634499e109685bb3d6f634a83d4db8ad44f0f59792`
+* **Monolith Master Merkle Root (`SHA-256`):** `da726aa136b4466490c35e4b02a2ef1b51cba7bd2abff4fcd8ae4df3f9c4fb4d`
 
 ---
 
@@ -197,8 +197,8 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Domain      : Air-Gapped Mesh, 88B FRAM Ring & AR-AA Borsuk SO(3) iCE40    │
 │ Invariant   : H_k=SHA256(H_{k-1}||F_k), Q(-q)=Q(q) & KILL>TRAP>HOLD>OPEN   │
 │ Gate I/O    : Capsule x SO(3)_Peres24 x UWB x GaP -> {OPEN,HOLD,TRAP,KILL} │
-│ Evidence    : L1/L1.5 268 Files, 336/336 Tests, 4-Way XOR==0, 12.70 MHz    │
-│ Witness Seal: HEAD @ 460a82a  |  SHA-256[:16]: 04e4915fd5ab1e02            │
+│ Evidence    : L1/L1.5 268 Files, 336/336, 5-Weld v1.1, 13.03 MHz           │
+│ Witness Seal: HEAD @ 2ef7605  |  SHA-256[:16]: bbba163b7a0b360f            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -331,7 +331,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`a4ef30e488e4a27f...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`da726aa136b44664...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
