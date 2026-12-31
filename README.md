@@ -58,9 +58,9 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **IV** | `RTDRA` | Real-Time Deterministic Routing & Cyber-Physical Fleet Authority | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `487d307` | `d9a0cf37442d73b1` |
 | **V** | `AIC-COACHING-SOVEREIGN-ENGINE` | Sovereign Decision-Support & Epistemic Drift Auditing | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `670aa58` | `37347725fb393ef2` |
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
-| **VII** | `FASE-SPEIL-ENIGMA` | Phase-Coherent State Reflection & Bidirectional Telemetry | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `ad0c28b` | `d252548c873bcae8` |
-| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `57d73b9` | `4dcd23713d0910fb` |
-| **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `b1dc772` | `75759e219db0e682` |
+| **VII** | `TOLLKRAFT` | Two-Way Zero-Float Border Sluice & `2T` Holonomy (ex `FASE-SPEIL-ENIGMA`) | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `39b466f` | `34240022d9e42678` |
+| **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `232f5d3` | `030ae93ed267f39c` |
+| **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `38b34ea` | `34a5bd67e65c904f` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `47f4aa3` | `9e1104c472a01a1b` |
@@ -69,7 +69,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `096cf53` | `6ee503a7e56db164` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `f62657cbc748faa1bfac3052c5d0ec5312b3f4c3f7f64fe37603dcab954d5809`
+* **Monolith Master Merkle Root (`SHA-256`):** `af1a77dae6d621fa351922053dfcce2e38a3df53d0bc763eab3d6dd8fd7ac258`
 
 ---
 
@@ -169,19 +169,19 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### MONOLITH VII // `FASE-SPEIL-ENIGMA`
+### MONOLITH VII // `TOLLKRAFT` (ex `FASE-SPEIL-ENIGMA`)
 
-![MONOLITH VII // FASE-SPEIL-ENIGMA (-240m Benthic K-POD) Architectural Plate](assets/monolith_vii_fase_speil.jpg)
+![MONOLITH VII // TOLLKRAFT (ex FASE-SPEIL-ENIGMA) Architectural Plate](assets/monolith_vii_fase_speil.jpg)
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ MONOLITH VII // FASE-SPEIL-ENIGMA                          [RING II VAULT] │
+│ MONOLITH VII // TOLLKRAFT (EX FASE-SPEIL-ENIGMA)           [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
-│ Domain      : Phase-Coherent State Reflection & Bidirectional Telemetry    │
-│ Invariant   : Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD    │
-│ Gate I/O    : ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}         │
-│ Evidence    : L1_DETERMINISTIC_SOFTWARE (Phase-Locked Mirroring Kernel)    │
-│ Witness Seal: HEAD @ ad0c28b  |  SHA-256[:16]: d252548c873bcae8            │
+│ Domain      : Two-Way Zero-Float Border Sluice & 2T Holonomy (14/14 Gates) │
+│ Invariant   : KILL(0x00)>TRAP(0x5A)>HOLD(0x3C)>TRANSITT(0xC3)>OPEN(0xA5)   │
+│ Gate I/O    : Parcel[2-Way] x 2T x W_ext -> {OPEN,TRANSITT,HOLD,TRAP,KILL} │
+│ Evidence    : L1/L1.5 5-Way XOR==0, 27.01 MHz iCE40UP5K, ATmega328P AVR    │
+│ Witness Seal: HEAD @ 39b466f  |  SHA-256[:16]: 34240022d9e42678            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -198,7 +198,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD     │
 │ Gate I/O    : MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}                 │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Software Append-Only Hash Ledger) │
-│ Witness Seal: HEAD @ 57d73b9  |  SHA-256[:16]: 4dcd23713d0910fb            │
+│ Witness Seal: HEAD @ 232f5d3  |  SHA-256[:16]: 030ae93ed267f39c            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -215,7 +215,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 │ Invariant   : Energy Boundedness: E_acoustic + E_dissipated <= E_supply    │
 │ Gate I/O    : HarmonicRegister x PressureState -> {OPEN, HOLD, KILL}       │
 │ Evidence    : L1_DETERMINISTIC_SOFTWARE (Coupled Oscillator Simulation)    │
-│ Witness Seal: HEAD @ b1dc772  |  SHA-256[:16]: 75759e219db0e682            │
+│ Witness Seal: HEAD @ 38b34ea  |  SHA-256[:16]: 34a5bd67e65c904f            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```

@@ -103,11 +103,11 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     ),
     MonolithSeal(
         monolith_id="MONOLITH VII",
-        codename="FASE-SPEIL-ENIGMA",
-        domain_class="Phase-Coherent State Reflection & Bidirectional Telemetry",
-        epistemic_law="Phase Residual |Delta_phi| <= epsilon_lock; Drift => HOLD",
-        gate_signature="ReferenceWave x ReflectedState -> {OPEN, HOLD, KILL}",
-        witness_head="ad0c28b",
+        codename="TOLLKRAFT",
+        domain_class="Two-Way Zero-Float Border Sluice & 2T Holonomy (ex FASE-SPEIL-ENIGMA)",
+        epistemic_law="KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > TRANSITT (0xC3) > OPEN (0xA5)",
+        gate_signature="Parcel[2-Way] x 2T_Holonomy x W_ext -> {OPEN, TRANSITT, HOLD, TRAP, KILL}",
+        witness_head="39b466f",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -116,7 +116,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage",
         epistemic_law="Hash Chain H_k = SHA256(H_{k-1} || Frame_k); Gap => HOLD",
         gate_signature="MeshCapsule x PrevHash -> {OPEN, HOLD, KILL}",
-        witness_head="57d73b9",
+        witness_head="232f5d3",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
@@ -125,7 +125,7 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
         domain_class="Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis",
         epistemic_law="Energy Boundedness: E_acoustic + E_dissipated <= E_supply",
         gate_signature="HarmonicRegister x PressureState -> {OPEN, HOLD, KILL}",
-        witness_head="b1dc772",
+        witness_head="38b34ea",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(
