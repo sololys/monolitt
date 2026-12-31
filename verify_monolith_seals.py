@@ -122,10 +122,10 @@ RING_II_MONOLITHS: Tuple[MonolithSeal, ...] = (
     MonolithSeal(
         monolith_id="MONOLITH IX",
         codename="ORGELKRAFT",
-        domain_class="Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis",
-        epistemic_law="Energy Boundedness: E_acoustic + E_dissipated <= E_supply",
-        gate_signature="HarmonicRegister x PressureState -> {OPEN, HOLD, KILL}",
-        witness_head="38b34ea",
+        domain_class="Exact-Rational Stoichiometry, Electrochemistry & 0-Float iCE40 Sluice",
+        epistemic_law="Mass Conservation (RB-12 Delta_R == 0) & KILL > TRAP > HOLD > OPEN",
+        gate_signature="StoichState[45] x 0-Float_RTL[13] -> {OPEN, HOLD, TRAP, KILL}",
+        witness_head="55d4a7a",
         vault_state="PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)",
     ),
     MonolithSeal(

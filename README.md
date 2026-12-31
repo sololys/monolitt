@@ -60,7 +60,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **VI** | `TONDERSHEELD` | Perimeter Isolation & Fail-Closed Defensive Boundary | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `823b3f3` | `67c7d37ce517191c` |
 | **VII** | `TOLLKRAFT` | Two-Way Zero-Float Border Sluice & `2T` Holonomy (ex `FASE-SPEIL-ENIGMA`) | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `39b466f` | `34240022d9e42678` |
 | **VIII** | `INFRANETT` | Air-Gapped Mesh Transport & Append-Only Hash-Chain Storage | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `232f5d3` | `030ae93ed267f39c` |
-| **IX** | `ORGELKRAFT` | Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `38b34ea` | `34a5bd67e65c904f` |
+| **IX** | `ORGELKRAFT` | Exact-Rational Stoichiometry, Electrochemistry & 0-Float iCE40 Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `55d4a7a` | `7b7750cfee470bfe` |
 | **X** | `GSCX-BATTERY-ENERGY-NETWORK` | Grid-Scale Electrochemical Storage & Thermal Envelope Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `f9de1db` | `b840f8f01e6d417a` |
 | **XI** | `FEMOS-BIOMIMETIC-NITROGENASE` | Biomimetic FeMo-Cofactor Catalytic Simulation & Reaction Gate | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `247b266` | `11702bda083991cb` |
 | **XII** | `ROSETTA-OMNI-CODEX` | `OMNI v0.1` Formal Realization Grammar & 3-Way Silicon Sluice | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `47f4aa3` | `9e1104c472a01a1b` |
@@ -69,7 +69,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 | **XV** | `KOSMOS` | Symplectic 3D `(q, p)` Surface-Plate Interlock & `KTRN` WAL Kernel | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `cb4cfa7` | `1a3497ba54b75b6a` |
 | **XVI** | `REALISERINGSGRAMMATIKK-ARTIFACT-FAMILY` | Multi-Door Realization Grammar Corpus & Admissibility Vault | `PRIVATE_RING_II` (`ALL RIGHTS RESERVED`) | `096cf53` | `6ee503a7e56db164` |
 
-* **Monolith Master Merkle Root (`SHA-256`):** `af1a77dae6d621fa351922053dfcce2e38a3df53d0bc763eab3d6dd8fd7ac258`
+* **Monolith Master Merkle Root (`SHA-256`):** `2b09dbd555379f3a1622678f6720b93525a684226f7663a1db2965162ee36d47`
 
 ---
 
@@ -211,11 +211,11 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 ┌────────────────────────────────────────────────────────────────────────────┐
 │ MONOLITH IX // ORGELKRAFT                                  [RING II VAULT] │
 ├────────────────────────────────────────────────────────────────────────────┤
-│ Domain      : Harmonic-Acoustic & Electro-Mechanical Actuation Synthesis   │
-│ Invariant   : Energy Boundedness: E_acoustic + E_dissipated <= E_supply    │
-│ Gate I/O    : HarmonicRegister x PressureState -> {OPEN, HOLD, KILL}       │
-│ Evidence    : L1_DETERMINISTIC_SOFTWARE (Coupled Oscillator Simulation)    │
-│ Witness Seal: HEAD @ 38b34ea  |  SHA-256[:16]: 34a5bd67e65c904f            │
+│ Domain      : Exact-Rational Stoichiometry, Electrochem & 0-Float iCE40    │
+│ Invariant   : Mass Conservation (RB-12 Delta_R == 0) & KILL>TRAP>HOLD>OPEN │
+│ Gate I/O    : StoichState[45] x 0-Float_RTL[13] -> {OPEN,HOLD,TRAP,KILL}   │
+│ Evidence    : L1/L1.5 138 Files, 45/45 RB-12, 150 Py, 6 HAL, 13 RTL 0-DSP  │
+│ Witness Seal: HEAD @ 55d4a7a  |  SHA-256[:16]: 7b7750cfee470bfe            │
 │ Vault State : PRIVATE_RING_II // 0.00 V DC (ALL RIGHTS RESERVED)           │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -331,7 +331,7 @@ $$\Phi(\text{State}) \longrightarrow \Pi_K(\text{Admissibility}) \longrightarrow
 
 ## 4. Deterministic Verification (`make verify`)
 
-This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`49d7ceebec43934a...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
+This repository includes a zero-dependency Python 3.10+ verification suite (`verify_monolith_seals.py`) that recomputes the 16 SHA-256 monolith descriptors, verifies the master Merkle root (`2b09dbd555379f3a...`), and audits `README.md`, `LICENSE`, and `NOTICE` against accidental IP or license leakage:
 
 ```bash
 make verify
